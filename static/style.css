@@ -1,0 +1,162 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Body */
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    background:linear-gradient(135deg,#4CAF50,#81C784,#A5D6A7);
+}
+
+/* Main Container */
+.container{
+    width:480px;
+    max-width:100%;
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    animation:fadeIn .8s ease;
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Heading */
+.container h1{
+    text-align:center;
+    color:#2E7D32;
+    margin-bottom:10px;
+    font-size:36px;
+}
+
+/* Subtitle */
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+    font-size:15px;
+}
+
+/* Labels */
+label{
+    display:block;
+    margin-top:18px;
+    margin-bottom:6px;
+    color:#333;
+    font-weight:600;
+}
+
+/* Inputs */
+input{
+    width:100%;
+    padding:13px 15px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:15px;
+    transition:.3s;
+}
+
+/* Focus */
+input:focus{
+    outline:none;
+    border-color:#43A047;
+    box-shadow:0 0 10px rgba(67,160,71,.25);
+}
+
+/* Button */
+button{
+    width:100%;
+    margin-top:30px;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#2E7D32;
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+/* Hover */
+button:hover{
+    background:#1B5E20;
+    transform:translateY(-2px);
+}
+
+/* Active */
+button:active{
+    transform:scale(.98);
+}
+
+/* Result */
+.result{
+    margin-top:30px;
+    background:#E8F5E9;
+    border-left:6px solid #2E7D32;
+    border-radius:12px;
+    padding:20px;
+    text-align:center;
+    animation:fadeIn .6s;
+}
+
+/* Result Heading */
+.result h2{
+    color:#2E7D32;
+    margin-bottom:10px;
+}
+
+/* Crop Name */
+.result h1{
+    color:#1B5E20;
+    font-size:34px;
+}
+
+/* Placeholder */
+input::placeholder{
+    color:#999;
+}
+
+/* Mobile */
+@media(max-width:600px){
+
+.container{
+    width:100%;
+    padding:25px;
+}
+
+.container h1{
+    font-size:30px;
+}
+
+button{
+    font-size:16px;
+}
+
+.result h1{
+    font-size:28px;
+}
+
+}
